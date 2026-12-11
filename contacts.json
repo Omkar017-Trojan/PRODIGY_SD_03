@@ -1,0 +1,20 @@
+[
+  {
+    "id": 2,
+    "name": "john Doe",
+    "phone": "8888854444",
+    "email": "johndoe@gmail.com"
+  },
+  {
+    "id": 3,
+    "name": "Trojan Jack",
+    "phone": "9895969791",
+    "email": "trojanjack017@gmail.com"
+  },
+  {
+    "id": 4,
+    "name": "Jack Rose",
+    "phone": "1234567890",
+    "email": "jack01@gmail.com"
+  }
+]
